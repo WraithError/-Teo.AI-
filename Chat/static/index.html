@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chatroom</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="bar">
+      <h1>Chatroom</h1>
+      <span id="status" class="pill" data-state="offline" role="status">offline</span>
+    </header>
+
+    <div class="body">
+      <main id="log" class="log" role="log" aria-live="polite" aria-label="Messages"></main>
+      <aside class="users" aria-label="People online">
+        <h2>Online <span id="count">0</span></h2>
+        <ul id="users"></ul>
+      </aside>
+    </div>
+
+    <form id="composer" class="composer" autocomplete="off">
+      <input id="text" type="text" placeholder="Write a message…" aria-label="Message" disabled>
+      <button id="send" type="submit" disabled>Send</button>
+    </form>
+  </div>
+
+  <div id="join" class="join" role="dialog" aria-modal="true" aria-labelledby="join-title">
+    <form id="join-form" class="card" autocomplete="off">
+      <h2 id="join-title">Join the chat</h2>
+      <label for="name">Your name</label>
+      <input id="name" type="text" autofocus>
+      <p id="join-error" class="error" role="alert"></p>
+      <button id="join-btn" type="submit">Join</button>
+    </form>
+  </div>
+
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>

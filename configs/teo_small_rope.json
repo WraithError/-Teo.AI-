@@ -1,0 +1,13 @@
+{
+  "_comment": "Same size as the baseline, but with the modern blocks from the Teo reference doc: rotary positions, RMSNorm, SwiGLU, 2 kv-heads, fused attention. Train it under its own --run-name and compare.",
+  "preset": "small",
+  "pos_encoding": "rope",
+  "norm": "rmsnorm",
+  "ffn": "swiglu",
+  "n_kv_head": 2,
+  "attn_impl": "sdpa",
+  "epochs": 300,
+  "batch_size": 16,
+  "lr": 0.0005,
+  "dropout": 0.2
+}

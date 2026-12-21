@@ -1,0 +1,8 @@
+{
+  "_comment": "The original Toy Teo recipe (learned positions, LayerNorm, ReLU MLP). Keep as the baseline every new idea is compared against.",
+  "preset": "small",
+  "epochs": 300,
+  "batch_size": 16,
+  "lr": 0.0005,
+  "dropout": 0.2
+}
